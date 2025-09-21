@@ -16,12 +16,12 @@
   align-items: center;
   height: 100vh;   /* exactly fit screen height */
   margin: 0;
-  overflow: hidden; /* prevent scrolling */
+   /* prevent scrolling */
 }
 
 .container {
   background-color: rgba(255, 255, 255, 0.433);
-  width: 500px;   /* reduced from 700px */
+  width: 600px;   /* reduced from 700px */
   padding: 18px;  /* smaller padding */
   border-radius: 12px;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
@@ -33,29 +33,31 @@
   align-items: center;
   gap: 8px;
   margin-bottom: 12px;
+  height: 70px;
   background-color: rgb(255, 255, 255);
 }
 
 .head img {
-  width: 50px;   /* reduced */
-  height: 50px;
+  width: 70px;   /* reduced */
+  height: 70px;
 }
 
 .head h2 {
   margin: 0;
-  font-size: 22px;  /* reduced */
+  font-size: 27px;  /* reduced */
   color: #333;
 }
 
 .head p {
   margin: 0;
-  font-size: 13px;
-  color: #777;
+  font-size: 15px;
+  color: blue;
+  font-weight: bold;
 }
 
 .chart-box {
   position: relative;
-  width: 200px;   /* reduced */
+  width: 300px;   /* reduced */
   margin: 0 auto 15px;
 }
 
@@ -79,8 +81,8 @@ label {
   display: block;
   margin: 10px 0;
   text-align: left;
-  font-size: 13px;   /* reduced */
-  font-weight: 500;
+  font-size: 15px;   /* reduced */
+  font-weight: 600;
   color: black;
 }
 
@@ -100,7 +102,7 @@ input[type="radio"] {
 .form-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  gap: 8px;
 }
 
 button {
@@ -135,7 +137,7 @@ button.reset:hover {
   font-size: 15px;   
   font-weight: bold;
   color: black;
-  height: 80px;   
+  height: 100px;   
   background-color: rgb(255, 255, 255);
 }
 
