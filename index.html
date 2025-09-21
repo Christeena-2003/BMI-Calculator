@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMI Calculator</title>
+  <style>
+    body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url(https://t4.ftcdn.net/jpg/05/38/57/69/360_F_538576970_T797mCxC4deaXV2bdWz9vCMr0k09qB7c.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;   /* exactly fit screen height */
+  margin: 0;
+  overflow: hidden; /* prevent scrolling */
+}
+
+.container {
+  background-color: rgba(255, 255, 255, 0.433);
+  width: 500px;   /* reduced from 700px */
+  padding: 18px;  /* smaller padding */
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  background-color: rgb(255, 255, 255);
+}
+
+.head img {
+  width: 50px;   /* reduced */
+  height: 50px;
+}
+
+.head h2 {
+  margin: 0;
+  font-size: 22px;  /* reduced */
+  color: #333;
+}
+
+.head p {
+  margin: 0;
+  font-size: 13px;
+  color: #777;
+}
+
+.chart-box {
+  position: relative;
+  width: 200px;   /* reduced */
+  margin: 0 auto 15px;
+}
+
+.chart-box img.chart {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.chart-box img.arrow {
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  height: 50px;   /* reduced from 70px */
+  transform: translateX(-50%) rotate(0deg);
+  transform-origin: center bottom;
+  transition: transform 0.6s ease;
+}
+
+label {
+  display: block;
+  margin: 10px 0;
+  text-align: left;
+  font-size: 13px;   /* reduced */
+  font-weight: 500;
+  color: black;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 6px;   /* smaller input */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+input[type="radio"] {
+  margin: 0 4px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+button {
+  width: 40%;
+  padding: 8px;   /* reduced */
+  margin: 8px 4px;
+  border: none;
+  border-radius: 6px;
+  background: red;
+  color: white;
+  font-size: 14px;   /* reduced */
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: rgba(255, 0, 0, 0.8);
+  transform: translateY(-2px);
+}
+
+button.reset {
+  background: black;
+}
+
+button.reset:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.result {
+  margin-top: 10px;
+  font-size: 15px;   
+  font-weight: bold;
+  color: black;
+  height: 80px;   
+  background-color: rgb(255, 255, 255);
+}
+
+  </style>
+</head>
+<body>
+    
+  <div class="container">
+    
+    <div class="head">
+      <img src="./logo of bmi.png" alt="logo">
+      <div>
+        <h2>BMI Calculator</h2>
+        <p>Body Mass Index</p>
+      </div>
+    </div>
+
+    <div class="chart-box">
+      <img class="chart" src="https://sneha-webdeveloper.github.io/BMI-Calculator/images/bmi.png" alt="chart">
+      <img class="arrow" id="arrow" src="https://sneha-webdeveloper.github.io/BMI-Calculator/images/arrow.png" alt="arrow">
+    </div>
+
+    <label>Gender:
+      <input id="male" type="radio" name="gender" value="male"> Male
+      <input id="female" type="radio" name="gender" value="female"> Female
+    </label>
+
+    <div class="form-row">
+      <label>Weight (kg):
+        <input type="text"  id="weight" placeholder="Your weight in kgs">
+      </label>
+     <br>
+      <label>Height (cm):
+        <input type="text"  id="height" placeholder="Your height in cms">
+      </label>
+      <br>
+    <label>Age (2 yrs and above):
+      <input type="text" id="age" placeholder="Your age in years">
+    </label>
+    </div>
+    <button onclick="calculateBMI()">Calculate</button>
+    <button class="reset" onclick="resetForm()">Reset</button>
+
+    <div class="result" id="result">
+        <h3>Your BMI is : </h3>
+    </div>
+  </div>
+
+
+</body>
+<script src="./bmi.js"></script>
+</html>
